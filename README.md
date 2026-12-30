@@ -1,34 +1,77 @@
-## Academic Record
-
 <div align="center">
 
-<table>
-  <tr>
-    <th colspan="2"><img src="https://img.shields.io/badge/BACHELOR_OF_TECHNOLOGY-355070?style=for-the-badge" alt="Bachelor of Technology"></th>
-  </tr>
-  <tr><td width="180"><b>Institution</b></td><td width="420">Mohan Babu University, Tirupati</td></tr>
-  <tr><td><b>Specialization</b></td><td>CSE (Artificial Intelligence & Machine Learning)</td></tr>
-  <tr><td><b>Duration</b></td><td>2024 – 2028 (Expected)</td></tr>
-  <tr><td><b>CGPA</b></td><td><img src="https://img.shields.io/badge/8.56_%2F_10.0-355070?style=for-the-badge" alt="CGPA 8.56 out of 10"></td></tr>
-</table>
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0B132B,50:1C2541,100:3A506B&height=180&section=header&text=MALLALA%20SRAVANI&fontSize=42&fontColor=5BC0BE&animation=fadeIn&desc=AI%20%26%20ML%20Engineer%20in%20the%20Making&descSize=18&descAlignY=72" width="100%" alt="Mallala Sravani">
 
-<br>
+<a href="https://linkedin.com/in/mallala-sravani"><img src="https://img.shields.io/badge/LinkedIn-1C2541?style=for-the-badge" alt="LinkedIn"></a>
+<a href="https://hackerrank.com/sravanireddy_m_1"><img src="https://img.shields.io/badge/HackerRank-3A506B?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"></a>
+<a href="mailto:mallalasravani58@gmail.com"><img src="https://img.shields.io/badge/Email-5BC0BE?style=for-the-badge&logo=gmail&logoColor=0B132B" alt="Email"></a>
 
-<table>
-  <tr>
-    <th colspan="2"><img src="https://img.shields.io/badge/INTERMEDIATE_(CLASS_XII)-6D597A?style=for-the-badge" alt="Intermediate, Class XII"></th>
-  </tr>
-  <tr><td width="180"><b>Institution</b></td><td width="420">Sri Vasista Junior College, Andhra Pradesh</td></tr>
-  <tr><td><b>Stream</b></td><td>MPC (Mathematics, Physics, Chemistry)</td></tr>
-  <tr><td><b>Completed</b></td><td>2024</td></tr>
-  <tr><td><b>Score</b></td><td><img src="https://img.shields.io/badge/94.9%25-6D597A?style=for-the-badge" alt="94.9 percent"></td></tr>
-</table>
+</div>
 
-<br>
+```bash
+sravani@github:~$ whoami
+B.Tech CSE (AI & ML) student, Mohan Babu University
 
-<table>
-  <tr>
-    <th colspan="2"><img src="https://img.shields.io/badge/SECONDARY_SCHOOL_(CLASS_X)-B56576?style=for-the-badge" alt="Secondary School, Class X"></th>
-  </tr>
-  <tr><td width="180"><b>Institution</b></td><td width="420">Sri Chaitanya School, Andhra Pradesh</td></tr>
-  <tr><td><b>Certificate</b></td><td>Secondary School Certificate (SSC)</td></tr>
+sravani@github:~$ cat focus.txt
+Problem solving | Database design | Robotic simulation
+
+sravani@github:~$ ./goal.sh
+Building real-world software and intelligent systems...
+```
+
+## My Journey
+
+```mermaid
+flowchart LR
+    A["SSC · 2022<br/>91.83%"] --> B["Intermediate · 2024<br/>94.9%"]
+    B --> C["B.Tech AI & ML · 2024–2028<br/>CGPA 8.56"]
+    C --> D(["Next: Software &<br/>Intelligent Systems"])
+    classDef done fill:#1C2541,stroke:#5BC0BE,color:#ffffff
+    classDef next fill:#5BC0BE,stroke:#0B132B,color:#0B132B
+    class A,B,C done
+    class D next
+```
+
+## Skill Map
+
+```mermaid
+flowchart LR
+    S(("Skills")) --> L["Languages"] --> L1["Java · Python"]
+    S --> W["Web & Data"] --> W1["HTML5 · CSS3 · MySQL · JDBC"]
+    S --> T["Tools"] --> T1["Git · GitHub · VS Code · RoboDK"]
+    S --> F["Core"] --> F1["DSA · OOP · Computer Architecture"]
+    classDef root fill:#5BC0BE,stroke:#0B132B,color:#0B132B
+    classDef branch fill:#1C2541,stroke:#5BC0BE,color:#ffffff
+    classDef leaf fill:#3A506B,stroke:#5BC0BE,color:#ffffff
+    class S root
+    class L,W,T,F branch
+    class L1,W1,T1,F1 leaf
+```
+
+## Projects
+
+<details open>
+<summary><b>Robotic Workspace Simulation & Trajectory Optimization</b> · RoboDK, Python</summary>
+
+- Simulated a multi-axis robotic workstation for precision pick-and-place cycles.
+- Analyzed kinematic paths, collision risk and joint trajectory efficiency.
+
+</details>
+
+<details>
+<summary><b>Relational Record Tracking & Management System</b> · Java, MySQL, JDBC</summary>
+
+- Built a transactional application to manage and filter student records.
+- Used parameterized SQL and sorting algorithms for integrity and fast retrieval.
+
+</details>
+
+## Highlights
+
+| 🥇 Robo Forge | 📜 Database Processing | 🌟 Mohana Mantra 2025 |
+|:---:|:---:|:---:|
+| First Place, ISTE university-wide competition | Certificate of Achievement | Certificate of Appreciation |
+
+**Certifications:** Hardware and Operating Systems (IBM) · Foundational Economics & Market Dynamics (University of Illinois)
+
+**Community:** National Service Scheme (NSS) volunteer
