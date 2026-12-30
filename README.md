@@ -1,65 +1,57 @@
-# Hi, I'm Mallala Sravani 👋
+Here's a more formal version, with no emojis or Python blocks and a cleaner layout. Copy it all, paste it over the old text in the [README editor](https://github.com/sravanireddym338/sravanireddym338/edit/main/README.md), check the **Preview** tab, then click **Commit changes**.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://linkedin.com/in/mallala-sravani)
-[![HackerRank](https://img.shields.io/badge/HackerRank-Profile-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black)](https://hackerrank.com/sravanireddy_m_1)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mallalasravani58@gmail.com)
+```markdown
+<h1 align="center">Mallala Sravani</h1>
 
-## 👩‍💻 About Me
+<p align="center">
+  <b>B.Tech CSE (Artificial Intelligence & Machine Learning) · Mohan Babu University</b><br>
+  Java · Python · SQL · Robotic Simulation
+</p>
 
-```python
-class MallalaSravani:
-    degree     = "B.Tech CSE (AI & ML)"
-    university = "Mohan Babu University, Tirupati"
-    batch      = 2028
-    cgpa       = 8.56
-    goal       = "Contribute to real-world software and intelligent systems"
-```
+<p align="center">
+  <a href="https://linkedin.com/in/mallala-sravani"><img src="https://img.shields.io/badge/LinkedIn-1F2937?style=flat-square" alt="LinkedIn"></a>
+  <a href="https://hackerrank.com/sravanireddy_m_1"><img src="https://img.shields.io/badge/HackerRank-1F2937?style=flat-square" alt="HackerRank"></a>
+  <a href="mailto:mallalasravani58@gmail.com"><img src="https://img.shields.io/badge/Email-1F2937?style=flat-square" alt="Email"></a>
+</p>
 
-## 🛠️ Skills
+---
 
-![Skills](https://skillicons.dev/icons?i=java,python,mysql,html,css,git,github,vscode)
+## Profile
 
-```python
-skills = {
-    "languages": ["Java", "Python"],
-    "web_db":    ["HTML5", "CSS3", "MySQL"],
-    "tools":     ["Git", "GitHub", "VS Code", "RoboDK"],
-    "core":      ["DSA", "OOP", "Computer Architecture", "Problem Solving"],
-}
-```
+Engineering student (CGPA 8.56/10, Class of 2028) with a foundation in data structures and algorithms, relational database design and robotic simulation. Seeking opportunities to contribute to real-world software and intelligent systems.
 
-## 🚀 Projects
+## Technical Skills
 
-```python
-projects = [
-    {
-        "name":  "Robotic Workspace Simulation & Trajectory Optimization",
-        "stack": ["RoboDK", "Python"],
-        "what":  "Multi-axis pick-and-place simulation with "
-                 "kinematic path and joint trajectory analysis",
-    },
-    {
-        "name":  "Relational Record Tracking & Management System",
-        "stack": ["Java", "MySQL", "JDBC"],
-        "what":  "Student record app with parameterized SQL "
-                 "and sorting for fast retrieval",
-    },
-]
-```
+| Area | Skills |
+|---|---|
+| **Languages** | Java, Python |
+| **Web** | HTML5, CSS3 |
+| **Database** | MySQL (schema design, query optimization), JDBC |
+| **Tools** | Git, GitHub, VS Code, RoboDK |
+| **Fundamentals** | DSA, OOP, Computer Architecture, Problem Solving |
 
-## 🏆 Achievements & Certifications
+## Projects
 
-```python
-achievements = [
-    "1st Place, Robo Forge (ISTE), university-wide robotics competition",
-    "Certificate of Achievement, Database Processing",
-    "Certificate of Appreciation, Mohana Mantra 2025",
-]
+**Robotic Workspace Simulation & Trajectory Optimization** · `RoboDK` `Python`
+- Simulated a multi-axis robotic workstation to automate precision pick-and-place cycles.
+- Calculated kinematic paths, reduced collision risk and analyzed joint trajectory efficiency.
 
-certifications = [
-    "Introduction to Hardware and Operating Systems (IBM, Coursera)",
-    "Foundational Economics & Market Dynamics (UIUC, Coursera)",
-]
+**Relational Record Tracking & Management System** · `Java` `MySQL` `JDBC`
+- Built a transactional application to manage, insert and filter normalized student records.
+- Applied parameterized SQL for data integrity and sorting algorithms for fast retrieval.
 
-volunteering = "National Service Scheme (NSS)"
+## Achievements
+
+- **First Place, Robo Forge (ISTE):** university-wide robotic design and problem-solving competition
+- **Certificate of Achievement:** Database Processing, Mohan Babu University
+- **Certificate of Appreciation:** student coordination and artistic representation, Mohana Mantra 2025
+
+## Certifications
+
+- Introduction to Hardware and Operating Systems, IBM (Coursera)
+- Foundational Economics & Market Dynamics Series, University of Illinois Urbana-Champaign (Coursera)
+
+## Volunteering
+
+**National Service Scheme (NSS):** coordinated campus health drives, literacy assistance and community welfare initiatives.
 ```
