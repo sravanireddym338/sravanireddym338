@@ -29,7 +29,7 @@
   <tr>
     <td><b>B.Tech CSE (AI & ML)</b></td>
     <td>Mohan Babu University, Tirupati</td>
-    <td align="center">2024 – 2028<br><sub>Expected</sub></td>
+    <td align="center">2025 – 2029<br><sub>Expected</sub></td>
     <td align="center"><img src="https://img.shields.io/badge/CGPA-8.56%2F10-355070?style=flat-square" alt="CGPA 8.56/10"></td>
   </tr>
   <tr>
