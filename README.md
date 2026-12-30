@@ -24,7 +24,7 @@ Building real-world software and intelligent systems...
 ```mermaid
 flowchart LR
     A["SSC · 2022<br/>91.83%"] --> B["Intermediate · 2024<br/>94.9%"]
-    B --> C["B.Tech AI & ML · 2024–2028<br/>CGPA 8.56"]
+    B --> C["B.Tech AI & ML<br/>2025–2029<br/>CGPA 8.56"]
     C --> D(["Next: Software &<br/>Intelligent Systems"])
     classDef done fill:#1C2541,stroke:#5BC0BE,color:#ffffff
     classDef next fill:#5BC0BE,stroke:#0B132B,color:#0B132B
@@ -37,9 +37,9 @@ flowchart LR
 ```mermaid
 flowchart LR
     S(("Skills")) --> L["Languages"] --> L1["Java · Python"]
-    S --> W["Web & Data"] --> W1["HTML5 · CSS3 · MySQL · JDBC"]
-    S --> T["Tools"] --> T1["Git · GitHub · VS Code · RoboDK"]
-    S --> F["Core"] --> F1["DSA · OOP · Computer Architecture"]
+    S --> W["Web & Data"] --> W1["HTML5 · CSS3<br/>MySQL · JDBC"]
+    S --> T["Tools"] --> T1["Git · GitHub<br/>VS Code · RoboDK"]
+    S --> F["Core"] --> F1["DSA · OOP<br/>Computer Architecture"]
     classDef root fill:#5BC0BE,stroke:#0B132B,color:#0B132B
     classDef branch fill:#1C2541,stroke:#5BC0BE,color:#ffffff
     classDef leaf fill:#3A506B,stroke:#5BC0BE,color:#ffffff
