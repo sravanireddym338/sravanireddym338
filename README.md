@@ -1,10 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0B132B,50:1C2541,100:3A506B&height=180&section=header&text=MALLALA%20SRAVANI&fontSize=42&fontColor=5BC0BE&animation=fadeIn&desc=AI%20%26%20ML%20Engineer%20in%20the%20Making&descSize=18&descAlignY=72" width="100%" alt="Mallala Sravani">
+<img src="https://capsule-render.vercel.app/api?type=transparent&height=90&text=Mallala%20Sravani&fontSize=44&fontColor=4A7FA7" width="100%" alt="Mallala Sravani">
 
-<a href="https://linkedin.com/in/mallala-sravani"><img src="https://img.shields.io/badge/LinkedIn-1C2541?style=for-the-badge" alt="LinkedIn"></a>
-<a href="https://hackerrank.com/sravanireddy_m_1"><img src="https://img.shields.io/badge/HackerRank-3A506B?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"></a>
-<a href="mailto:mallalasravani58@gmail.com"><img src="https://img.shields.io/badge/Email-5BC0BE?style=for-the-badge&logo=gmail&logoColor=0B132B" alt="Email"></a>
+B.Tech CSE (AI & ML) · Mohan Babu University
+
+<a href="https://linkedin.com/in/mallala-sravani"><img src="https://img.shields.io/badge/LinkedIn-2E4A62?style=for-the-badge" alt="LinkedIn"></a>
+<a href="https://hackerrank.com/sravanireddy_m_1"><img src="https://img.shields.io/badge/HackerRank-4A7FA7?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"></a>
+<a href="mailto:mallalasravani58@gmail.com"><img src="https://img.shields.io/badge/Email-6C91A8?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 
 </div>
 
@@ -26,8 +28,8 @@ flowchart LR
     A["SSC · 2022<br/>91.83%"] --> B["Intermediate · 2024<br/>94.9%"]
     B --> C["B.Tech AI & ML<br/>2025–2029<br/>CGPA 8.56"]
     C --> D(["Next: Software &<br/>Intelligent Systems"])
-    classDef done fill:#1C2541,stroke:#5BC0BE,color:#ffffff
-    classDef next fill:#5BC0BE,stroke:#0B132B,color:#0B132B
+    classDef done fill:#2E4A62,stroke:#8FB8D0,color:#ffffff
+    classDef next fill:#8FB8D0,stroke:#2E4A62,color:#1B2A3A
     class A,B,C done
     class D next
 ```
@@ -40,9 +42,9 @@ flowchart LR
     S --> W["Web & Data"] --> W1["HTML5 · CSS3<br/>MySQL · JDBC"]
     S --> T["Tools"] --> T1["Git · GitHub<br/>VS Code · RoboDK"]
     S --> F["Core"] --> F1["DSA · OOP<br/>Computer Architecture"]
-    classDef root fill:#5BC0BE,stroke:#0B132B,color:#0B132B
-    classDef branch fill:#1C2541,stroke:#5BC0BE,color:#ffffff
-    classDef leaf fill:#3A506B,stroke:#5BC0BE,color:#ffffff
+    classDef root fill:#8FB8D0,stroke:#2E4A62,color:#1B2A3A
+    classDef branch fill:#2E4A62,stroke:#8FB8D0,color:#ffffff
+    classDef leaf fill:#4A7FA7,stroke:#8FB8D0,color:#ffffff
     class S root
     class L,W,T,F branch
     class L1,W1,T1,F1 leaf
@@ -66,12 +68,34 @@ flowchart LR
 
 </details>
 
-## Highlights
+## Certificates
 
-| 🥇 Robo Forge | 📜 Database Processing | 🌟 Mohana Mantra 2025 |
-|:---:|:---:|:---:|
-| First Place, ISTE university-wide competition | Certificate of Achievement | Certificate of Appreciation |
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="ibm-z-datathon.png" width="100%" alt="IBM Z Datathon 2026 certificate"><br>
+      <b>IBM Z Datathon 2026</b><br>
+      <sub>Participation · 17 October 2026<br>Shooting Stars Foundation, powered by IBM</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="robo-forge.png" width="100%" alt="Robo Forge certificate"><br>
+      <b>Robo Forge</b><br>
+      <sub>Participation · 22 September 2026<br>ISTE, Mohan Babu University</sub>
+    </td>
+  </tr>
+</table>
 
-**Certifications:** Hardware and Operating Systems (IBM) · Foundational Economics & Market Dynamics (University of Illinois)
+| More Certificates | Details |
+|---|---|
+| Introduction to Hardware and Operating Systems | IBM, Coursera |
+| Foundational Economics & Market Dynamics Series | University of Illinois Urbana-Champaign, Coursera |
+| Achievement in Database Processing | Mohan Babu University |
+| Appreciation, Mohana Mantra 2025 | Student coordination and artistic representation |
 
-**Community:** National Service Scheme (NSS) volunteer
+## Achievement
+
+**First Place, Robo Forge (ISTE):** university-wide robotic design and problem-solving competition
+
+## Community
+
+National Service Scheme (NSS) volunteer
