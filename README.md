@@ -1,101 +1,132 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=transparent&height=90&text=Mallala%20Sravani&fontSize=44&fontColor=4A7FA7" width="100%" alt="Mallala Sravani">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4C1D95,50:1D4ED8,100:0891B2&height=230&section=header&text=Mallala%20Sravani&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Aspiring%20Machine%20Learning%20Engineer&descSize=20&descAlignY=57&animation=fadeIn" width="100%" alt="Mallala Sravani, Aspiring Machine Learning Engineer">
 
-B.Tech CSE (AI & ML) · Mohan Babu University
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1200&color=3B82F6&center=true&vCenter=true&width=600&lines=Artificial+Intelligence+%26+Machine+Learning;Java+foundation%2C+learning+Python;Exploring+Full+Stack+Development" alt="Artificial Intelligence and Machine Learning">
 
-<a href="https://linkedin.com/in/mallala-sravani"><img src="https://img.shields.io/badge/LinkedIn-2E4A62?style=for-the-badge" alt="LinkedIn"></a>
-<a href="https://hackerrank.com/sravanireddy_m_1"><img src="https://img.shields.io/badge/HackerRank-4A7FA7?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"></a>
-<a href="mailto:mallalasravani58@gmail.com"><img src="https://img.shields.io/badge/Email-6C91A8?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+I am a Computer Science (AI & ML) student building a strong programming foundation<br>
+to design intelligent, useful software as a Machine Learning Engineer.
 
 </div>
 
-```bash
-sravani@github:~$ whoami
-B.Tech CSE (AI & ML) student, Mohan Babu University
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B5CF6,50:3B82F6,100:06B6D4&height=2" width="100%" alt="">
 
-sravani@github:~$ cat focus.txt
-Problem solving | Database design | Robotic simulation
+## 01 · Model Card
 
-sravani@github:~$ ./goal.sh
-Building real-world software and intelligent systems...
+```yaml
+model: Mallala Sravani
+program: B.Tech CSE (AI & ML), 2nd Year
+university: Mohan Babu University
+cgpa: 8.56
+objective: Machine Learning Engineer
+interests: [Artificial Intelligence, Machine Learning, Software Development]
+community: National Service Scheme (NSS) volunteer
+status: learning, building, improving
 ```
 
-## My Journey
+## 02 · Technical Skills
+
+<div align="center">
+
+![Existing](https://img.shields.io/badge/BLUE-I_use_it-3B82F6?style=flat-square) ![Learning](https://img.shields.io/badge/VIOLET-Learning-7C3AED?style=flat-square)
+
+| Category | Technologies |
+|:--|:--|
+| **Programming Languages** | ![Java](https://img.shields.io/badge/Java-3B82F6?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-7C3AED?style=for-the-badge&logo=python&logoColor=white) |
+| **Web & Database** | ![MySQL](https://img.shields.io/badge/MySQL-3B82F6?style=for-the-badge&logo=mysql&logoColor=white) ![HTML](https://img.shields.io/badge/HTML5-7C3AED?style=for-the-badge&logo=html5&logoColor=white) ![Full Stack](https://img.shields.io/badge/Full_Stack-7C3AED?style=for-the-badge) |
+| **AI & Machine Learning** | ![Machine Learning](https://img.shields.io/badge/Machine_Learning-7C3AED?style=for-the-badge) |
+| **Developer Tools** | ![Git](https://img.shields.io/badge/Git-3B82F6?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-3B82F6?style=for-the-badge&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-3B82F6?style=for-the-badge) ![RoboDK](https://img.shields.io/badge/RoboDK-3B82F6?style=for-the-badge) |
+
+</div>
+
+## 03 · Learning Roadmap
 
 ```mermaid
 flowchart LR
-    A["SSC · 2022<br/>91.83%"] --> B["Intermediate · 2024<br/>94.9%"]
-    B --> C["B.Tech AI & ML<br/>2025–2029<br/>CGPA 8.56"]
-    C --> D(["Next: Software &<br/>Intelligent Systems"])
-    classDef done fill:#2E4A62,stroke:#8FB8D0,color:#ffffff
-    classDef next fill:#8FB8D0,stroke:#2E4A62,color:#1B2A3A
-    class A,B,C done
-    class D next
+    J["Java<br/>Foundation"] --> P["Python"] --> M["Machine<br/>Learning"] --> G(["ML Engineer"])
+    J --> H["HTML"] --> F["Full Stack<br/>Development"] --> G
+    classDef known fill:#3B82F6,stroke:#93C5FD,color:#ffffff
+    classDef learning fill:#5B21B6,stroke:#A78BFA,color:#ffffff
+    classDef goal fill:#0E7490,stroke:#22D3EE,color:#ffffff
+    class J known
+    class P,M,H,F learning
+    class G goal
 ```
 
-## Skill Map
+## 04 · Featured Projects
 
-```mermaid
-flowchart LR
-    S(("Skills")) --> L["Languages"] --> L1["Java · Python"]
-    S --> W["Web & Data"] --> W1["HTML5 · CSS3<br/>MySQL · JDBC"]
-    S --> T["Tools"] --> T1["Git · GitHub<br/>VS Code · RoboDK"]
-    S --> F["Core"] --> F1["DSA · OOP<br/>Computer Architecture"]
-    classDef root fill:#8FB8D0,stroke:#2E4A62,color:#1B2A3A
-    classDef branch fill:#2E4A62,stroke:#8FB8D0,color:#ffffff
-    classDef leaf fill:#4A7FA7,stroke:#8FB8D0,color:#ffffff
-    class S root
-    class L,W,T,F branch
-    class L1,W1,T1,F1 leaf
-```
+<div align="center">
 
-## Projects
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E1B4B,100:164E63&height=160&text=Project%20Preview&fontSize=26&fontColor=A5F3FC" width="100%" alt="Robotics project preview placeholder">
 
-<details open>
-<summary><b>Robotic Workspace Simulation & Trajectory Optimization</b> · RoboDK, Python</summary>
+### Robotic Workspace Simulation & Trajectory Optimization
 
-- Simulated a multi-axis robotic workstation for precision pick-and-place cycles.
-- Analyzed kinematic paths, collision risk and joint trajectory efficiency.
+A multi-axis robotic workstation simulation for precision pick-and-place cycles,<br>
+with kinematic path and joint trajectory analysis.
 
-</details>
+`RoboDK` `Python`
+
+<a href="https://github.com/sravanireddym338?tab=repositories"><img src="https://img.shields.io/badge/View_Repository-1F2937?style=for-the-badge&logo=github&logoColor=white" alt="View repository"></a>
+
+<br><br>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:164E63,100:1E1B4B&height=160&text=Project%20Preview&fontSize=26&fontColor=A5F3FC" width="100%" alt="Records project preview placeholder">
+
+### Relational Record Tracking & Management System
+
+A transactional application to manage and filter student records,<br>
+using parameterized SQL and sorting algorithms.
+
+`Java` `MySQL` `JDBC`
+
+<a href="https://github.com/sravanireddym338?tab=repositories"><img src="https://img.shields.io/badge/View_Repository-1F2937?style=for-the-badge&logo=github&logoColor=white" alt="View repository"></a>
+
+</div>
+
+## 05 · GitHub Analytics
+
+<div align="center">
+
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=sravanireddym338&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=22D3EE&text_color=C9D1D9" alt="GitHub statistics">
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=sravanireddym338&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9" alt="Most used languages">
+
+<img src="https://streak-stats.demolab.com?user=sravanireddym338&hide_border=true&background=0D1117&ring=8B5CF6&fire=22D3EE&currStreakLabel=A78BFA&currStreakNum=C9D1D9&sideNums=C9D1D9&sideLabels=C9D1D9&dates=8B949E" alt="Contribution streak">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sravanireddym338&bg_color=0d1117&color=c9d1d9&line=8b5cf6&point=22d3ee&area=true&area_color=3b82f6&hide_border=true" width="100%" alt="Contribution graph">
+
+</div>
+
+## 06 · Certifications & Achievements
+
+| Certificate | Issued by | Type |
+|:--|:--|:--|
+| **IBM Z Datathon 2026** | Shooting Stars Foundation, powered by IBM | Hackathon participation |
+| **Robo Forge 2026** | ISTE, Mohan Babu University | Participation |
+| **Introduction to Hardware and Operating Systems** | IBM, Coursera | Course |
+| **Foundational Economics & Market Dynamics Series** | University of Illinois Urbana-Champaign, Coursera | Course |
+| **Database Processing** | Mohan Babu University | Achievement |
+| **Mohana Mantra 2025** | Student coordination and artistic representation | Appreciation |
 
 <details>
-<summary><b>Relational Record Tracking & Management System</b> · Java, MySQL, JDBC</summary>
-
-- Built a transactional application to manage and filter student records.
-- Used parameterized SQL and sorting algorithms for integrity and fast retrieval.
-
+<summary><b>View certificate images</b></summary>
+<br>
+<img src="ibm-z-datathon.png" width="49%" alt="IBM Z Datathon certificate">
+<img src="robo-forge.png" width="49%" alt="Robo Forge certificate">
 </details>
 
-## Certificates
+<!-- Internships: when you have one, remove these comment marks
+**Internship:** Role, Company, Duration
+-->
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <img src="ibm-z-datathon.png" width="100%" alt="IBM Z Datathon 2026 certificate"><br>
-      <b>IBM Z Datathon 2026</b><br>
-      <sub>Participation · 17 October 2026<br>Shooting Stars Foundation, powered by IBM</sub>
-    </td>
-    <td width="50%" align="center">
-      <img src="robo-forge.png" width="100%" alt="Robo Forge certificate"><br>
-      <b>Robo Forge</b><br>
-      <sub>Participation · 22 September 2026<br>ISTE, Mohan Babu University</sub>
-    </td>
-  </tr>
-</table>
+## 07 · Connect
 
-| More Certificates | Details |
-|---|---|
-| Introduction to Hardware and Operating Systems | IBM, Coursera |
-| Foundational Economics & Market Dynamics Series | University of Illinois Urbana-Champaign, Coursera |
-| Achievement in Database Processing | Mohan Babu University |
-| Appreciation, Mohana Mantra 2025 | Student coordination and artistic representation |
+<div align="center">
 
-## Achievement
+<a href="https://www.linkedin.com/in/mallala-sravani-876bb6424/"><img src="https://img.shields.io/badge/LinkedIn-1D4ED8?style=for-the-badge" alt="LinkedIn"></a>
+<a href="https://github.com/sravanireddym338"><img src="https://img.shields.io/badge/GitHub-5B21B6?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+<a href="https://hackerrank.com/sravanireddy_m_1"><img src="https://img.shields.io/badge/HackerRank-0E7490?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"></a>
+<a href="mailto:mallalasravani58@gmail.com"><img src="https://img.shields.io/badge/Email-374151?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 
-**First Place, Robo Forge (ISTE):** university-wide robotic design and problem-solving competition
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4C1D95,50:1D4ED8,100:0891B2&height=110&section=footer" width="100%" alt="">
 
-## Community
-
-National Service Scheme (NSS) volunteer
+</div>
