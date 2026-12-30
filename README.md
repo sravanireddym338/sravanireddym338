@@ -1,6 +1,3 @@
-Here's a more formal version, with no emojis or Python blocks and a cleaner layout. Copy it all, paste it over the old text in the [README editor](https://github.com/sravanireddym338/sravanireddym338/edit/main/README.md), check the **Preview** tab, then click **Commit changes**.
-
-```markdown
 <h1 align="center">Mallala Sravani</h1>
 
 <p align="center">
@@ -54,4 +51,3 @@ Engineering student (CGPA 8.56/10, Class of 2028) with a foundation in data stru
 ## Volunteering
 
 **National Service Scheme (NSS):** coordinated campus health drives, literacy assistance and community welfare initiatives.
-```
