@@ -15,17 +15,17 @@ to design intelligent, useful software as a Machine Learning Engineer.
 
 Hello! I'm **Mallala Sravani**, a passionate Computer Science student specializing in Artificial Intelligence and Machine Learning.
 
-🎓 B.Tech CSE – AI & ML  
-🏛️ Mohan Babu University  
-📚 Second Year Student  
-📊 CGPA: 8.56  
-🎯 Aspiring Machine Learning Engineer
+ B.Tech CSE – AI & ML  
+ Mohan Babu University  
+ Second Year Student  
+ CGPA: 8.56  
+ Aspiring Machine Learning Engineer
 
-- 💡 Interested in Artificial Intelligence and Machine Learning.
-- 💻 Currently learning Python and Full Stack Development.
-- 🚀 Exploring new technologies and building practical projects.
-- 🧠 Interested in problem-solving and software development.
-- 🌱 Continuously improving my technical skills.
+-  Interested in Artificial Intelligence and Machine Learning.
+-  Currently learning Python and Full Stack Development.
+-  Exploring new technologies and building practical projects.
+-  Interested in problem-solving and software development.
+-  Continuously improving my technical skills.
 
 **My Philosophy:** Learn something new every day, build something meaningful, and keep growing.
 
@@ -39,7 +39,7 @@ Hello! I'm **Mallala Sravani**, a passionate Computer Science student specializi
 
 ---
 
-## 💻 TECHNICAL SKILLS
+##  TECHNICAL SKILLS
 
 <div align="center">
 
@@ -170,7 +170,7 @@ ISTE – Mohan Babu University
 
 ---
 
-## 🌐 CONNECT WITH ME
+##  CONNECT WITH ME
 
 <div align="center">
 
