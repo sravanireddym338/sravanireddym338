@@ -1,27 +1,17 @@
-
-<!-- ========================================= -->
-<!--          SRAVANI'S GITHUB PROFILE          -->
-<!-- ========================================= -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:4B0082,100:00D4FF&height=200&section=header&text=MALLALA%20SRAVANI&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20%26%20ML%20Student%20%7C%20Aspiring%20ML%20Engineer&descAlignY=58&descSize=17" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4C1D95,50:1D4ED8,100:0891B2&height=230&section=header&text=Mallala%20Sravani&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Aspiring%20Machine%20Learning%20Engineer&descSize=20&descAlignY=57&animation=fadeIn" width="100%" alt="Mallala Sravani, Aspiring Machine Learning Engineer">
 
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Computer+Science+%7C+AI+%26+Machine+Learning;Learning+%7C+Building+%7C+Innovating;Turning+Ideas+into+Real+Projects" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1200&color=3B82F6&center=true&vCenter=true&width=600&lines=Artificial+Intelligence+%26+Machine+Learning;Java+foundation%2C+learning+Python;Exploring+Full+Stack+Development" alt="Artificial Intelligence and Machine Learning">
 
-<br/>
-
-<a href="https://github.com/sravanireddym338">
-<img src="https://komarev.com/ghpvc/?username=sravanireddym338&label=PROFILE%20VIEWS&color=blueviolet&style=for-the-badge" />
-</a>
+I am a Computer Science (AI & ML) student building a strong programming foundation<br>
+to design intelligent, useful software as a Machine Learning Engineer.
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B5CF6,50:3B82F6,100:06B6D4&height=2" width="100%" alt="">
 
-## 👩‍💻 ABOUT ME
+##  ABOUT ME
 
 Hello! I'm **Mallala Sravani**, a passionate Computer Science student specializing in Artificial Intelligence and Machine Learning.
 
