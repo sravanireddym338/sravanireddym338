@@ -13,15 +13,46 @@ to design intelligent, useful software as a Machine Learning Engineer.
 
 ## 01 · Model Card
 
-```yaml
-model: Mallala Sravani
-program: B.Tech CSE (AI & ML), 2nd Year
-university: Mohan Babu University
-cgpa: 8.56
-objective: Machine Learning Engineer
-interests: [Artificial Intelligence, Machine Learning, Software Development]
-community: National Service Scheme (NSS) volunteer
-status: learning, building, improving
+<div align="center">
+
+<img src="https://img.shields.io/badge/MALLALA_SRAVANI-MODEL_CARD-4F7C82?style=for-the-badge&labelColor=1B2A3A" alt="Mallala Sravani, Model Card">
+
+<table>
+  <tr>
+    <td><b>Program</b></td>
+    <td><img src="https://img.shields.io/badge/B.Tech_CSE_(AI_%26_ML)-2nd_Year-2E4A62?style=flat-square&labelColor=1B2A3A" alt="B.Tech CSE (AI & ML), 2nd Year"></td>
+  </tr>
+  <tr>
+    <td><b>University</b></td>
+    <td><img src="https://img.shields.io/badge/Mohan_Babu_University-3D6A8A?style=flat-square" alt="Mohan Babu University"></td>
+  </tr>
+  <tr>
+    <td><b>CGPA</b></td>
+    <td><img src="https://img.shields.io/badge/8.56-4F7C82?style=flat-square" alt="8.56"></td>
+  </tr>
+  <tr>
+    <td><b>Objective</b></td>
+    <td><img src="https://img.shields.io/badge/Machine_Learning_Engineer-5E548E?style=flat-square" alt="Machine Learning Engineer"></td>
+  </tr>
+  <tr>
+    <td><b>Interests</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Artificial_Intelligence-2E4A62?style=flat-square" alt="Artificial Intelligence">
+      <img src="https://img.shields.io/badge/Machine_Learning-3D6A8A?style=flat-square" alt="Machine Learning">
+      <img src="https://img.shields.io/badge/Software_Development-4F7C82?style=flat-square" alt="Software Development">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Community</b></td>
+    <td><img src="https://img.shields.io/badge/National_Service_Scheme_(NSS)-Volunteer-6B7A8F?style=flat-square&labelColor=1B2A3A" alt="National Service Scheme (NSS) Volunteer"></td>
+  </tr>
+  <tr>
+    <td><b>Status</b></td>
+    <td><img src="https://img.shields.io/badge/Learning_%C2%B7_Building_%C2%B7_Improving-5E548E?style=flat-square" alt="Learning, building, improving"></td>
+  </tr>
+</table>
+
+</div>
 ```
 
 ## 02 · Technical Skills
